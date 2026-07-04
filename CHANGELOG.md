@@ -5,3 +5,4 @@
 - 2026-07-02: optimize tokenURI loop
 - 2026-07-02: add security notes
 - 2026-07-04: add events for tracking
+- 2026-07-04: add opensea metadata fields
