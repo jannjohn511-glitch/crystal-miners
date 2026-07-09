@@ -6,3 +6,4 @@
 - 2026-07-02: add security notes
 - 2026-07-04: add events for tracking
 - 2026-07-04: add opensea metadata fields
+- 2026-07-09: fix royalty calculation
